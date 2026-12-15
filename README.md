@@ -1,4 +1,4 @@
-# Nebula Agent (CLI Chatbot)
+# CLI Chatbot
 
 This repository contains my first iteration of a terminal-based AI agent. It is a foundational step in my journey toward building autonomous AI systems. 
 
